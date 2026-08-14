@@ -1,0 +1,12 @@
+[project]
+name = "nodra"
+version = "0.1.0"
+description = "AI Service for Nodra"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "fastapi==0.141.1",
+    "uvicorn[standard]==0.52.1",
+]
+
+[tool.uv]
+package = false
