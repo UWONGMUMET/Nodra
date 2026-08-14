@@ -1,0 +1,14 @@
+node_modules/
+.env
+
+ai/.venv/
+**/__pycache__/
+*.py[cod]
+
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+storage/analyses/*
+!storage/analyses/.gitkeep
+
+.DS_Store
