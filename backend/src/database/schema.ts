@@ -87,3 +87,6 @@ export const analyses = pgTable(
 
 export type LogFile = typeof logFiles.$inferSelect;
 export type NewLogFile = typeof logFiles.$inferInsert;
+export type AnalysisRow = typeof analyses.$inferSelect;
+export type AnalysisStatus = AnalysisRow["status"];
+export type LogFileStatus = LogFile["status"];
