@@ -67,3 +67,8 @@ export const deleteUpload = async (
     await file.delete();
   }
 };
+
+export const getUploadAbsolutePath = (
+  relativePath: string,
+): string =>
+  resolveInsideUploads(relativePath);
