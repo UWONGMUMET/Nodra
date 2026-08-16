@@ -3,6 +3,7 @@ import { Elysia } from "elysia";
 
 import { config } from "./config";
 import { db } from "./database/client";
+import { analysisRoutes } from "./modules/analyses/analysis.route";
 import { logFileRoutes } from "./modules/log-files/log-file.route";
 import { AppError } from "./utils/app-error";
 
@@ -74,4 +75,5 @@ export const app = new Elysia({
             });
         }
     })
-    .use(logFileRoutes);
+    .use(logFileRoutes)
+    .use(analysisRoutes);
